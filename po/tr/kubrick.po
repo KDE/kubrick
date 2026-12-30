@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-26 00:42+0000\n"
-"PO-Revision-Date: 2026-07-21 21:01+0300\n"
+"PO-Revision-Date: 2026-12-29 23:13+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar SOYTETİR, Serdar Dalgıç, Kaan ÖZDİNÇER, Emir SARI"
+msgstr "Serdar SOYTETİR, Serdar DALGIÇ, Kaan ÖZDİNÇER, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -56,10 +56,10 @@ msgid ""
 "moves is set to zero.  Please select your number of shuffling moves in the "
 "options dialog at menu item Game->Choose Puzzle Type->Make Your Own…"
 msgstr ""
-"Üzgünüm, Küp şu an karıştırılamıyor. Karıştırma hareketlerinin sayısı sıfıra "
+"Üzgünüm, Küp şu an karıştırılamıyor. Karıştırma hamlelerinin sayısı sıfıra "
 "ayarlanmış durumda. Lütfen seçenekler iletişim kutusunda  Oyun → Bulmaca "
-"Türünü Seç → Kendi Bulmacanı Yap… menü ögesinden karıştırma hareketi "
-"sayısını seçin."
+"Türünü Seç → Kendi Bulmacanı Yap… menü ögesinden karıştırma hamlesi sayısını "
+"seçin."
 
 #: game.cpp:149
 #, kde-format
@@ -132,7 +132,7 @@ msgstr "Dosya Bulunamadı"
 #: game.cpp:1044
 #, kde-format
 msgid "Only one of your dimensions can be one cubie wide."
-msgstr "Boyutlarınızdan yalnızca biri bir küp genişliğinde olabilir."
+msgstr "Boyutlarınızdan yalnızca biri bir küpçük genişliğinde olabilir."
 
 #: game.cpp:1045
 #, kde-format
@@ -198,7 +198,7 @@ msgstr "Küp boyutları:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Moves per shuffle (difficulty):"
-msgstr "Karıştırma başına hareket (zorluk derecesi):"
+msgstr "Karıştırma başına hamle (zorluk derecesi):"
 
 #: gamedialog.cpp:68
 #, kde-format
@@ -208,7 +208,7 @@ msgstr "Küp boyutları: %1 × %2 × %3"
 #: gamedialog.cpp:74
 #, kde-format
 msgid "Moves per shuffle (difficulty): %1"
-msgstr "Karıştırma başına hareket (zorluk derecesi): %1"
+msgstr "Karıştırma başına hamle (zorluk derecesi): %1"
 
 #: gamedialog.cpp:81
 #, kde-format
@@ -229,19 +229,19 @@ msgstr "Karıştırma işlemi yapılırken seyretmek ister misiniz?"
 #, kde-format
 msgctxt "@option:check"
 msgid "Watch your moves in progress?"
-msgstr "Hamlelerinizi hareket halinde seyretmek ister misiniz?"
+msgstr "Kendi hamleleriniz yapılırken seyretmek ister misiniz?"
 
 #: gamedialog.cpp:108
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Speed of moves:"
-msgstr "Hareketlerin hızı:"
+msgstr "Hamle hızı:"
 
 #: gamedialog.cpp:118
 #, no-c-format, kde-format
 msgctxt "@label:spinbox"
 msgid "% of bevel on edges of cubies:"
-msgstr "Küplerin kenarlarında eğim yüzdesi"
+msgstr "Küpçük kenarlarındaki eğim yüzdesi:"
 
 #: gamedialog.cpp:175
 #, kde-format
@@ -261,12 +261,12 @@ msgstr ""
 "ancak yalnızca bir yüzü 1 boyut olabilir (aksi takdirde bulmaca saçma olur "
 "zaten). En kolay bulmaca 2 × 2 × 1’dir ve 3 × 3 × 1 de orijinal Rubik Küpüne "
 "(3 × 3 × 3) alışmak için güzel bir ısınma seçeneğidir. Basit bulmacalar "
-"2’den 5’e karıştırma hareketine sahiptirler, zor bir 3 × 3 × 3 bulmacası ise "
+"2’den 5’e karıştırma hamlesine sahiptirler, zor bir 3 × 3 × 3 bulmacası ise "
 "10’dan 20’ye kadar — ya da sıfır karıştırmayı seçip sonra da küpü kendiniz "
 "karıştırabilirsiniz, belki de bir arkadaşınıza çözdürmek istersiniz diye.\n"
-"Diğer seçenekler karıştırmayı ve/veya kendi hareketlerinizi seyretmek "
-"isteyip istemediğinizi ve canlandırmaların ne kadar hızlı gerçekleşeceğine "
-"karar vermeye yarar. Eğim seçeneği küçük küplerin nasıl göründüğünü "
+"Diğer seçenekler karıştırmayı ve/veya kendi hamlelerinizi seyretmek isteyip "
+"istemediğinizi ve canlandırmaların ne kadar hızlı gerçekleşeceğine karar "
+"vermeye yarar. Eğim seçeneği küçük küplerin nasıl göründüğünü "
 "etkilemektedir. Ne demek istediğimizi daha iyi anlamak için onu 30’a "
 "ayarlayın."
 
@@ -521,7 +521,7 @@ msgstr "&Yeni Bulmaca"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Start a new puzzle"
-msgstr "Yeni bir bulmaca başlatın."
+msgstr "Yeni bir bulmaca başlat"
 
 #: kubrick.cpp:205
 #, kde-format
@@ -530,7 +530,7 @@ msgid ""
 "Finishes the puzzle you are working on and start a new puzzle with the same "
 "dimensions and number of shuffling moves."
 msgstr ""
-"Uğraştığınız bulmacayı bitirin ve aynı boyutlarda ve karıştırma hareketi "
+"Uğraştığınız bulmacayı bitirin ve aynı boyutlarda ve karıştırma hamlesi "
 "sayısında yeni bir bulmacaya başlayın."
 
 #: kubrick.cpp:213
@@ -543,7 +543,7 @@ msgstr "Bulmaca &Yükle…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reload a saved puzzle from a file"
-msgstr "Kaydedilmiş bir bulmacayı dosyadan yükleyin."
+msgstr "Kaydedilmiş bir bulmacayı dosyadan yükle"
 
 #: kubrick.cpp:215
 #, kde-format
@@ -553,7 +553,7 @@ msgid ""
 "dimensions, settings, current state and history of moves."
 msgstr ""
 "Daha önce bir dosyaya kaydettiğiniz bulmacayı boyutları, ayarları, geçerli "
-"durumu ve hareketlerin geçmişiyle birlikte yeniden yükler."
+"durumu ve hamlelerin geçmişiyle birlikte yeniden yükler."
 
 #: kubrick.cpp:223
 #, kde-format
@@ -565,7 +565,7 @@ msgstr "Bulmacayı &Kaydet…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Save the puzzle on a file"
-msgstr "Bulmacayı bir dosyaya kaydedin."
+msgstr "Bulmacayı bir dosyaya kaydet"
 
 #: kubrick.cpp:225
 #, kde-format
@@ -574,8 +574,8 @@ msgid ""
 "Saves the puzzle on a file, including its dimensions, settings, current "
 "state and history of moves."
 msgstr ""
-"Bulmacayı boyutları, ayarları, geçerli durumu ve hareketlerin geçmişiyle "
-"birlikte dosyaya kayder."
+"Bulmacayı boyutları, ayarları, geçerli durumu ve hamlelerin geçmişiyle "
+"birlikte dosyaya kaydeder."
 
 #: kubrick.cpp:232
 #, kde-format
@@ -593,31 +593,31 @@ msgstr "Bulmacayı &Yeniden Başlat…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo all previous moves and start again"
-msgstr "Önceki hareketlerin tümünü geri alın ve yeniden başlayın."
+msgstr "Önceki tüm hamleleri geri al ve yeniden başla"
 
 #: kubrick.cpp:240
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Undoes all previous moves and start again."
-msgstr "Önceki hareketlerin tümünü geri alır ve yeniden başlatır."
+msgstr "Önceki tüm hamleleri geri alır ve yeniden başlatır."
 
 #: kubrick.cpp:252
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Undo the last move"
-msgstr "Son hareketi geri al"
+msgstr "Son hamleyi geri al"
 
 #: kubrick.cpp:253
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Undoes the last move."
-msgstr "Son hareketi geri alır."
+msgstr "Son hamleyi geri alır."
 
 #: kubrick.cpp:258
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Redo a previously undone move"
-msgstr "Geri alınmış bir önceki hareketi yinele"
+msgstr "Geri alınmış bir önceki hamleyi yinele"
 
 #: kubrick.cpp:259
 #, kde-format
@@ -625,7 +625,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "Redoes a previously undone move (repeatedly from the start if required)."
 msgstr ""
-"Geri alınmış bir önceki hareketi yineler (gerekirse başlangıçtan itibaren "
+"Geri alınmış bir önceki hamleyi yineler (gerekirse başlangıçtan itibaren "
 "yineleyerek)."
 
 #: kubrick.cpp:265
@@ -686,8 +686,8 @@ msgid ""
 "together and the cube's axes are parallel to the XYZ axes, thus making "
 "keyboard moves properly meaningful."
 msgstr ""
-"Üst, ön ve sağ yüzlerin birlikte gözükmesi ve klavye hareketlerini daha "
-"anlamlı hale getirsin diye küpün eksenlerinin XYZ eksenlerine paralel "
+"Üst, ön ve sağ yüzlerin birlikte gözükmesi ve klavye hamlelerini daha "
+"anlamlı hâle getirsin diye küpün eksenlerinin XYZ eksenlerine paralel "
 "şekilde durması için küpü yeniden yerleştirir."
 
 #: kubrick.cpp:292
@@ -730,10 +730,10 @@ msgstr ""
 "Arka, Üst ve Alt Yüzleri anlatmak için Right, Left, Front, Back, Up ve Down "
 "sözcüklerinin ilk harflerinden oluşan RLFBUD harflerine dayanmaktadır. "
 "Normal görünümde, RFU harfleri (SağÖnÜst) üç görünür yüzün saat yönündeki "
-"hareketleri, LBD ise (SolArkaAlt) görünmeyen yüzlerin saat yönünün tersine "
-"hareketleri göstermektedir. Herhangi bir harfe ' (kesme imi) eklemek, bu "
-"harfin hareketinin tam tersi yönünde bir hareketi göstermektedir. İç "
-"dilimleri hareket ettirmek için en yakın yüzdeki harfin önüne nokta koyun."
+"hamleleri, LBD ise (SolArkaAlt) görünmeyen yüzlerin saat yönünün tersine "
+"hamleleri göstermektedir. Herhangi bir harfe ' (kesme imi) eklemek, bu "
+"harfin hamlesinin tam tersi yönünde bir hamleyi göstermektedir. İç dilimleri "
+"hareket ettirmek için en yakın yüzdeki harfin önüne nokta koyun."
 
 #: kubrick.cpp:342
 #, kde-format
@@ -763,7 +763,7 @@ msgstr "Çok Z&or"
 #, kde-format
 msgctxt "@action"
 msgid "Make Your Own…"
-msgstr "Kendininkini Yap…"
+msgstr "Kendi Bulmacanı Yap…"
 
 #: kubrick.cpp:371
 #, kde-format
@@ -834,7 +834,7 @@ msgstr "Karış&tırmayı Seyret"
 #, kde-format
 msgctxt "@option:check"
 msgid "Watch Your &Own Moves"
-msgstr "&Kendi hareketlerini izle"
+msgstr "&Kendi hamlelerini izle"
 
 #: kubrick.cpp:429
 #, kde-format
@@ -918,19 +918,19 @@ msgstr "“Arka” Yüzü Hareket Ettir"
 #, kde-format
 msgctxt "@action"
 msgid "Anti-Clockwise Move"
-msgstr "Saat Yönünün Tersine Hareket Ettir"
+msgstr "Saat Yönünün Tersine Hamle"
 
 #: kubrick.cpp:484
 #, kde-format
 msgctxt "@action"
 msgid "Singmaster Two-Slice Move"
-msgstr "Singmaster İki Dilimli Hareketi"
+msgstr "Singmaster İki Dilim Hamlesi"
 
 #: kubrick.cpp:486
 #, kde-format
 msgctxt "@action"
 msgid "Singmaster Anti-Slice Move"
-msgstr "Singmaster Anti Dilim Hareketi"
+msgstr "Singmaster Karşı Dilim Hamlesi"
 
 #: kubrick.cpp:488
 #, kde-format
@@ -942,13 +942,13 @@ msgstr "İç Dilimi Hareket Ettir"
 #, kde-format
 msgctxt "@action"
 msgid "Complete a Singmaster Move"
-msgstr "Tam Bir Singmaster Hareketi"
+msgstr "Bir Singmaster Hamlesini Tamamla"
 
 #: kubrick.cpp:494
 #, kde-format
 msgctxt "@action"
 msgid "Add Space to Singmaster Moves"
-msgstr "Singmaster Hareketleri için Boşluk Ekle"
+msgstr "Singmaster Hamleleri için Boşluk Ekle"
 
 #: kubrick.cpp:499
 #, kde-format
@@ -966,22 +966,22 @@ msgstr "Sevimli Desenler"
 #, kde-format
 msgctxt "@title:window"
 msgid "Solution Moves"
-msgstr "Çözüm Hareketleri"
+msgstr "Çözüm Hamleleri"
 
 #: kubrick.cpp:649
 #, kde-format
 msgid "%1x%2x%3 cube, %4 shuffling moves"
-msgstr "%1 × %2 × %3 küp, %4 karıştırma hareketi"
+msgstr "%1 × %2 × %3 küp, %4 karıştırma hamlesi"
 
 #: kubrick.cpp:653
 #, kde-format
 msgid "%1x%2x%3 brick, %4 shuffling moves"
-msgstr "%1 × %2 × %3 tuğla, %4 karıştırma hareketi"
+msgstr "%1 × %2 × %3 tuğla, %4 karıştırma hamlesi"
 
 #: kubrick.cpp:657
 #, kde-format
 msgid "%1x%2x%3 mat, %4 shuffling moves"
-msgstr "%1 × %2 × %3 mat, %4 karıştırma hareketi"
+msgstr "%1 × %2 × %3 mat, %4 karıştırma hamlesi"
 
 #. i18n: ectx: Menu (puzzles)
 #: kubrickui.rc:10
@@ -1005,7 +1005,7 @@ msgstr "&Sevimli Desenler"
 #: kubrickui.rc:33
 #, kde-format
 msgid "&Solution Moves"
-msgstr "&Çözüm Hareketleri"
+msgstr "&Çözüm Hamleleri"
 
 #: main.cpp:25
 #, kde-format
